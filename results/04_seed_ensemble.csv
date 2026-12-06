@@ -1,0 +1,10 @@
+model,horizon_min,rmse_end,diff vs LR (traj),p_value
+"GRU, 5-seed ensemble",30,20.365608,-0.006612543946181049,0.539
+"GRU, 5-seed ensemble",60,33.412727,-0.3144244729180521,0.243
+"GRU, 5-seed ensemble",120,49.83461,-0.02063482677247208,0.486
+"TCN, 5-seed ensemble",30,20.90886,0.4228455379781,0.924
+"TCN, 5-seed ensemble",60,34.2658,0.3148198521960488,0.814
+"TCN, 5-seed ensemble",120,50.845425,0.8002185229471124,0.964
+"Transformer, 5-seed ensemble",30,21.39379,0.7443645612661491,0.994
+"Transformer, 5-seed ensemble",60,34.62202,0.6833769558834852,0.991
+"Transformer, 5-seed ensemble",120,50.887432,1.0487739621772505,0.998

@@ -1,0 +1,5 @@
+# Strip outputs, execution counts and volatile metadata from notebooks when they are
+# staged (git add). The notebooks on disk keep their outputs; only the committed
+# version is clean. Activate once per clone with:  nbstripout --install
+*.ipynb filter=nbstripout
+*.ipynb diff=ipynb

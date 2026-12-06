@@ -1,0 +1,23 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+# lock files that Word / PowerPoint create while a document is open
+~$*
+
+# OhioT1DM is distributed under a data use agreement -> never commit the raw data
+Ohio Data/
+data/processed/
+# per-window predictions contain the true glucose values, so they stay local too
+results/*.npz
+
+# Trained weights can be regenerated with the notebooks
+models/
+
+# Course material, report template, slides and other files that are not part of the submission
+not_submitted/
+presentation/
+report/

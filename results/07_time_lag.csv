@@ -1,0 +1,16 @@
+model,horizon_min,time_lag_mean,time_lag_sd
+Persistence,30,30.0,0.0
+Persistence,60,60.0,0.0
+Persistence,120,120.0,0.0
+Linear regression,30,23.75,2.5
+Linear regression,60,52.5,2.886751345948129
+Linear regression,120,112.5,2.886751345948129
+GRU,30,23.75,2.5
+GRU,60,51.25,2.5
+GRU,120,101.25,2.5
+TCN,30,26.25,2.5
+TCN,60,52.5,2.886751345948129
+TCN,120,106.25,4.7871355387816905
+Transformer,30,26.25,2.5
+Transformer,60,52.5,2.886751345948129
+Transformer,120,106.25,4.7871355387816905

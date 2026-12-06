@@ -1,0 +1,17 @@
+{
+  "lr": {
+    "cgm": {
+      "hist_len": 6,
+      "alpha": 0.0
+    },
+    "physio_ctx": {
+      "hist_len": 12,
+      "alpha": 0.0
+    },
+    "raw_ctx": {
+      "hist_len": 6,
+      "alpha": 0.0
+    }
+  },
+  "best_ctx": "raw_ctx"
+}
